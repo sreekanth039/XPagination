@@ -1,4 +1,4 @@
-import Pagination from "./Pagination.jsx";
+import Pagination from "./pagination.jsx";
 
 import "./App.css";
 
