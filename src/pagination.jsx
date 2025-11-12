@@ -14,7 +14,7 @@ const Pagination = () => {
         const responseData = await response.json();
         setData(responseData);
       } catch (error) {
-        console.error("failed to fetch data", error);
+        alert("failed to fetch data", error);
       }
     };
     getData();
